@@ -1,0 +1,16 @@
+# Core dependencies
+langchain>=0.1.0
+langchain-core>=0.1.0
+langgraph>=0.0.20
+httpx>=0.25.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# OpenAI (optional - only needed for main.py with LangGraph orchestration)
+# Skip if using main_direct.py
+langchain-openai>=0.0.5
+openai>=1.0.0
+
+# Authentication (for key-pair auth)
+cryptography>=41.0.0
+PyJWT>=2.8.0
